@@ -1,1 +1,1 @@
-Welcome to the harmonyxr wiki!
+This is the HarmonyXR wiki, which collects information recorded during the development process.
